@@ -1,0 +1,15 @@
+# Ignore everything by default
+*
+
+# But don't ignore directories
+!*/
+
+# Explicitly include files that should always be present
+!.gitignore
+!README.md
+
+# Add specific release file patterns here, e.g.:
+# !*.exe
+# !*.dmg
+# !*.AppImage
+# !*.apk
